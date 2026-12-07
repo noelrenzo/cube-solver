@@ -8,7 +8,7 @@ import { initTables, solve } from './twophase.mjs';
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const SLICE = 6e6; // search nodes per view; 6 views per cube
+const SLICE = 1.5e6; // search nodes per view; 6 views per cube
 
 // Facelet geometry (the net in cube.mjs's header), to turn the whole cube about the U-R-F diagonal.
 const FACES = 'URFDLB';
